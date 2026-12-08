@@ -93,3 +93,5 @@
 !user/.config/nvim/plugin/smart_tab_languages.lua
 !user/.config/nvim/plugin/ui_overrides.lua
 !user/.zshenv
+!user/.config/shell/
+!user/.config/shell/capture.sh
